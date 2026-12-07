@@ -1,0 +1,682 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel adoev="2026" csempeMod="MENU" id="2691" info="Bevallás a távközlési szolgáltatást nyújtók távközlési adójáról" mainDocumentId="2691" major="1" minor="0" mukodesiMod="NORMAL" name="2691" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a távközlési szolgáltatást nyújtók távközlési adójáról" webName="2691" webOnell="false">
+    <Form id="2691" name="2691" webDefaultLength="4" webInfo="Bevallás a távközlési szolgáltatást nyújtók távközlési adójáról" webName="2691">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <BalanceData adonem="345" fid="0A0001A002A" msg="befizetendő"/>
+        <BalanceData adonem="345" fid="0A0001A003A" msg="visszaigényelhető"/>
+        <BalanceData adonem="215" fid="0A0001A004A" msg="befizetendő"/>
+        <BalanceData adonem="215" fid="0A0001A005A" msg="visszaigényelhető"/>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120010.html" fgroupType="NORMAL" id="120010" name="Adózó adatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Fid>0A0001C005A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001C001A" label="Adózó adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adószám" webLength="3" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001C002A" label="Adózó adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adóazon_jel" webLength="3" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG3">
+                        <Field id="0A0001C004A" label="Jogelőd adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="jogelőd_adószám" webLength="3" wId="FG1_G1_I1_IG3_F1" calculated="false" default="false" help="D_28863.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG1_G2">
+                <Layout type="INLINE" wId="FG1_G2_I1">
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG1_G2_I1_IG1">
+                        <Field id="0A0001C005A" label="Adózó neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adózó_név" webLength="12" wId="FG1_G2_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout longLabel="false" type="VERTICAL" wId="FG1_V3">
+                <Field id="120051" label="Ügyintéző adatai" mandatory="false" readonly="false" searcher="false" type="LINK" wId="FG1_V3_F1" calculated="false" default="false" irids="0" metaType="0">
+                    <FGroupId>120012</FGroupId>
+                </Field>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120012.html" fgroupType="NORMAL" id="120012" name="Ügyintéző adatai" wId="FG2">
+            <Fid>0A0001C006A</Fid>
+            <Fid>0A0001C007A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="9" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001C006A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ügyint_név" webLength="9" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001C007A" label="Telefonszáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ügyint_telszám" webLength="3" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120013.html" fgroupType="NORMAL" id="120013" name="Bevallás jellemzői, javítás (helyesbítés) jelölése" wId="FG3">
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Fid>0A0001D003A</Fid>
+            <Fid>0A0001D004A</Fid>
+            <Fid>0A0001D005A</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_G1_I1_IG1">
+                        <Field id="0A0001C003A" label="Hibásnak minősített bevallás vonalkódja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="javítandó_vonalkód" webLength="4" wId="FG3_G1_I1_IG1_F1" calculated="false" default="false" help="D_28862.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout help="S_25.html" label="Bevallás" type="SUBTITLE" wId="FG3_ST2">
+                <Layout type="GROUP" wId="FG3_ST2_G1">
+                    <Layout type="INLINE" wId="FG3_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST2_G1_I1_IG1">
+                            <Field id="0A0001D001A" label="Időszak kezdete" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="bevtól" webLength="2" wId="FG3_ST2_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="2026.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
+                            <Field id="120155" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="-" style="" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST2_G1_I1_IG3">
+                            <Field id="0A0001D002A" label="Időszak vége" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="bevig" webLength="2" wId="FG3_ST2_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="2026.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG3_G3">
+                <Layout type="INLINE" wId="FG3_G3_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G3_I1_IG1">
+                        <Field id="0A0001D003A" label="Jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bev_jelleg" webLength="2" wId="FG3_G3_I1_IG1_F1" calculated="false" default="false" dynList="false" help="D_29035.html" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G3_I1_IG2">
+                        <Field id="0A0001D004A" label="Típusa" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bev_típus" webLength="2" wId="FG3_G3_I1_IG2_F1" calculated="false" default="false" dynList="false" help="D_29041.html" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G3_I1_IG3">
+                        <Field id="0A0001D005A" label="Fajtája" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bev_fajtája" webLength="2" wId="FG3_G3_I1_IG3_F1" calculated="false" default="false" dynList="false" help="D_29038.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="3" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120014.html" fgroupType="NORMAL" id="120014" name="Távközlési adó meghatározásának tájékoztató adatai" wId="FG4">
+            <Fid>0B0001C0001AA</Fid>
+            <Fid>0B0001C0001BA</Fid>
+            <Fid>0B0001C0001CA</Fid>
+            <Fid>0B0001C0002AA</Fid>
+            <Fid>0B0001C0002BA</Fid>
+            <Fid>0B0001C0002CA</Fid>
+            <Fid>0B0001C0003AA</Fid>
+            <Fid>0B0001C0003BA</Fid>
+            <Fid>0B0001C0003CA</Fid>
+            <Fid>0B0001C0004AA</Fid>
+            <Fid>0B0001C0004BA</Fid>
+            <Fid>0B0001C0004CA</Fid>
+            <Layout help="S_408.html" label="1. Hívószámról indított adóköteles hívások időtartama  (megkezdett percek összege)" type="SUBTITLE" wId="FG4_ST1">
+                <Layout type="GROUP" wId="FG4_ST1_G1">
+                    <Layout type="INLINE" wId="FG4_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST1_G1_I1_IG1">
+                            <Field id="0B0001C0001AA" label="Magánszemélyhez köthető adatok" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A1" webLength="4" wId="FG4_ST1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!perc" maxLength="13" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST1_G1_I1_IG2">
+                            <Field id="0B0001C0001BA" label="Nem magánszemélyhez köthető adatok" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B1" webLength="4" wId="FG4_ST1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="!perc" maxLength="13" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST1_G1_I1_IG3">
+                            <Field id="0B0001C0001CA" label="Összesen" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C1" webLength="4" wId="FG4_ST1_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="!perc" maxLength="14" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout help="S_411.html" label="2. Hívószámról indított nem adóköteles hívások  időtartama (megkezdett percek összege)" type="SUBTITLE" wId="FG4_ST2">
+                <Layout type="GROUP" wId="FG4_ST2_G1">
+                    <Layout type="INLINE" wId="FG4_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST2_G1_I1_IG1">
+                            <Field id="0B0001C0002AA" label="Magánszemélyhez köthető adatok" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A2" webLength="4" wId="FG4_ST2_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!perc" maxLength="13" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST2_G1_I1_IG2">
+                            <Field id="0B0001C0002BA" label="Nem magánszemélyhez köthető adatok" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B2" webLength="4" wId="FG4_ST2_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="!perc" maxLength="13" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST2_G1_I1_IG3">
+                            <Field id="0B0001C0002CA" label="Összesen" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C2" webLength="4" wId="FG4_ST2_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="!perc" maxLength="14" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout help="S_416.html" label="3. Hívószámról küldött adóköteles üzenetek - szolgáltatóval  kötött szerződés szerint  - darabszáma" type="SUBTITLE" wId="FG4_ST3">
+                <Layout type="GROUP" wId="FG4_ST3_G1">
+                    <Layout type="INLINE" wId="FG4_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST3_G1_I1_IG1">
+                            <Field id="0B0001C0003AA" label="Magánszemélyhez köthető adatok" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A3" webLength="4" wId="FG4_ST3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!db" maxLength="13" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST3_G1_I1_IG2">
+                            <Field id="0B0001C0003BA" label="Nem magánszemélyhez köthető adatok" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B3" webLength="4" wId="FG4_ST3_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="!db" maxLength="13" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST3_G1_I1_IG3">
+                            <Field id="0B0001C0003CA" label="Összesen" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C3" webLength="4" wId="FG4_ST3_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="!db" maxLength="14" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout help="S_410.html" label="4. Hívószámról küldött nem adóköteles üzenetek -  szolgáltatóval kötött szerződés szerint  -  darabszáma" type="SUBTITLE" wId="FG4_ST4">
+                <Layout type="GROUP" wId="FG4_ST4_G1">
+                    <Layout type="INLINE" wId="FG4_ST4_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST4_G1_I1_IG1">
+                            <Field id="0B0001C0004AA" label="Magánszemélyhez köthető adatok" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A4" webLength="4" wId="FG4_ST4_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="!db" maxLength="13" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST4_G1_I1_IG2">
+                            <Field id="0B0001C0004BA" label="Nem magánszemélyhez köthető adatok" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B4" webLength="4" wId="FG4_ST4_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="!db" maxLength="13" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_ST4_G1_I1_IG3">
+                            <Field id="0B0001C0004CA" label="Összesen" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C4" webLength="4" wId="FG4_ST4_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="!db" maxLength="14" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="4" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120040.html" fgroupType="NORMAL" id="120040" name="Távközlési adó megállapítása" wId="FG5">
+            <Fid>0B0001D0010AA</Fid>
+            <Fid>0B0001D0010BA</Fid>
+            <Fid>0B0001D0010CA</Fid>
+            <Fid>0B0001D0011AA</Fid>
+            <Fid>0B0001D0011BA</Fid>
+            <Fid>0B0001D0011CA</Fid>
+            <Fid>0B0001D0012CA</Fid>
+            <Layout help="S_392.html" label="10. Hívószámról indított adóköteles hívások időtartama  (megkezdett percek összege)" type="SUBTITLE" wId="FG5_ST1">
+                <Layout type="GROUP" wId="FG5_ST1_G1">
+                    <Layout type="INLINE" wId="FG5_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST1_G1_I1_IG1">
+                            <Field id="0B0001D0010AA" label="Magánszemélyhez köthető adóalap" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A10" webLength="4" wId="FG5_ST1_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="!perc" maxLength="14" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST1_G1_I1_IG2">
+                            <Field id="0B0001D0010BA" label="Nem magánszemélyhez köthető adóalap" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B10" webLength="4" wId="FG5_ST1_G1_I1_IG2_F1" calculated="true" default="false" irids="3" mask="!perc" maxLength="14" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST1_G1_I1_IG3">
+                            <Field id="0B0001D0010CA" label="Adó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C10" webLength="4" wId="FG5_ST1_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="!forint" maxLength="15" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout help="S_417.html" label="11. Hívószámról küldött adóköteles üzenetek - szolgáltatóval  kötött szerződés szerint  - darabszáma" type="SUBTITLE" wId="FG5_ST2">
+                <Layout type="GROUP" wId="FG5_ST2_G1">
+                    <Layout type="INLINE" wId="FG5_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST2_G1_I1_IG1">
+                            <Field id="0B0001D0011AA" label="Magánszemélyhez köthető adóalap" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A11" webLength="4" wId="FG5_ST2_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="!db" maxLength="14" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST2_G1_I1_IG2">
+                            <Field id="0B0001D0011BA" label="Nem magánszemélyhez köthető adóalap" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]B11" webLength="4" wId="FG5_ST2_G1_I1_IG2_F1" calculated="true" default="false" irids="3" mask="!db" maxLength="14" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST2_G1_I1_IG3">
+                            <Field id="0B0001D0011CA" label="Adó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C11" webLength="4" wId="FG5_ST2_G1_I1_IG3_F1" calculated="true" default="false" irids="3" mask="!forint" maxLength="15" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout help="S_396.html" label="12. Összesen" type="SUBTITLE" wId="FG5_ST3">
+                <Layout type="GROUP" wId="FG5_ST3_G1">
+                    <Layout type="INLINE" wId="FG5_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_ST3_G1_I1_IG1">
+                            <Field id="0B0001D0012CA" label="Adó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C12" webLength="4" wId="FG5_ST3_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="!ezer" maxLength="13" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="5" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120169.html" fgroupType="NORMAL" id="120169" name="Ismételt önellenőrzés" wId="FG6">
+            <Fid>0C0001C001A</Fid>
+            <Layout type="HORIZONTAL" wId="FG6_H1">
+                <Field id="0C0001C001A" label="Ismételt önellenőrzés jelölése" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="ism_önell" webLength="4" wId="FG6_H1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="6" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120015.html" fgroupType="NORMAL" id="120015" name="Önellenőrzés" wId="FG7">
+            <Fid>0C0001D0001AA</Fid>
+            <Fid>0C0001D0001BA</Fid>
+            <Fid>0C0001D0002AA</Fid>
+            <Fid>0C0001D0002BA</Fid>
+            <Fid>0C0001D0003BA</Fid>
+            <Fid>0C0001D0004CA</Fid>
+            <Layout help="S_80.html" label="1. Hívószámról indított adóköteles hívások" type="SUBTITLE" wId="FG7_ST1">
+                <Layout type="GROUP" wId="FG7_ST1_G1">
+                    <Layout type="INLINE" wId="FG7_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST1_G1_I1_IG1">
+                            <Field id="0C0001D0001AA" label="Adóalap változása" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A1" webLength="4" wId="FG7_ST1_G1_I1_IG1_F1" calculated="false" default="false" irids="10" mask="!perc " maxLength="10" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST1_G1_I1_IG2">
+                            <Field id="0C0001D0001BA" label="Adókötelezettség változása" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]B1" webLength="4" wId="FG7_ST1_G1_I1_IG2_F1" calculated="false" default="false" irids="10" mask="!forint " maxLength="15" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout help="S_82.html" label="2. Hívószámról küldött adóköteles üzenetek" type="SUBTITLE" wId="FG7_ST2">
+                <Layout type="GROUP" wId="FG7_ST2_G1">
+                    <Layout type="INLINE" wId="FG7_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG1">
+                            <Field id="0C0001D0002AA" label="Adóalap változása" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]A2" webLength="4" wId="FG7_ST2_G1_I1_IG1_F1" calculated="false" default="false" irids="10" mask="!db " maxLength="10" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_ST2_G1_I1_IG2">
+                            <Field id="0C0001D0002BA" label="Adókötelezettség változása" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]B2" webLength="4" wId="FG7_ST2_G1_I1_IG2_F1" calculated="false" default="false" irids="10" mask="!forint " maxLength="15" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout help="S_89.html" label="3. Adókötelezettség változása összesen" type="SUBTITLE" wId="FG7_ST3">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_ST3_V1">
+                    <Field ariaText="3. Adókötelezettség változása összesen" id="0C0001D0003BA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]B3" webLength="4" wId="FG7_ST3_V1_F1" calculated="true" default="false" irids="10" mask="!ezer " maxLength="13" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout help="S_84.html" label="4. Az önellenőrzési pótlék összege" type="SUBTITLE" wId="FG7_ST4">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG7_ST4_V1">
+                    <Field ariaText="4. Az önellenőrzési pótlék összege" id="0C0001D0004CA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C4" webLength="4" wId="FG7_ST4_V1_F1" calculated="false" default="false" irids="10" mask="!ezer " maxLength="13" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="-1" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="WEBHEADER" id="120174" name="Fejléc" wId="FG8">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Fid>0A0001C005A</Fid>
+            <Layout type="GROUP" wId="FG8_G1">
+                <Layout type="INLINE" wId="FG8_G1_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG8_G1_I1_IG1">
+                        <Field id="0A0001C001A" label="Adózó adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adószám" webLength="3" wId="FG8_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG8_G1_I1_IG2">
+                        <Field id="0A0001C002A" label="Adózó adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adóazon_jel" webLength="3" wId="FG8_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG8_G1_I1_IG3">
+                        <Field id="0A0001C004A" label="Jogelőd adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="jogelőd_adószám" webLength="3" wId="FG8_G1_I1_IG3_F1" calculated="false" default="false" help="D_28863.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG8_G2">
+                <Layout type="INLINE" wId="FG8_G2_I1">
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG8_G2_I1_IG1">
+                        <Field id="0A0001C005A" label="Adózó neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adózó_név" webLength="12" wId="FG8_G2_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="-1" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="EGYENLEG" id="120171" name="Egyenlegek" wId="FG9">
+            <Fid>0A0001A002A</Fid>
+            <Fid>0A0001A004A</Fid>
+            <Fid>0A0001A003A</Fid>
+            <Fid>0A0001A005A</Fid>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="M_120001.html" id="120001" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120010</FieldGroupId>
+                    <FieldGroupId>120012</FieldGroupId>
+                    <FieldGroupId>120013</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120006.html" id="120006" leaf="true" name="Távközlési adó meghatározása" parentId="ROOT_MENUITEM" pos="2" wizard="false">
+                    <FieldGroupId>120014</FieldGroupId>
+                    <FieldGroupId>120040</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120007.html" id="120007" leaf="true" name="Önellenőrzés" parentId="ROOT_MENUITEM" pos="3" wizard="false">
+                    <FieldGroupId>120169</FieldGroupId>
+                    <FieldGroupId>120015</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+                <TileMenuItem id="120006"/>
+                <TileMenuItem id="120007"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="warning">
+            <CalcId>101000</CalcId>
+            <CalcId>101001</CalcId>
+            <Msg>Kérjük, ellenőrizze, hogy a távközlési adó ezer Ft-ra kerekítve van e feltüntetve! (Hibakód=&lt;M101&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="error">
+            <CalcId>101002</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="3" msgLevel="warning">
+            <CalcId>15314</CalcId>
+            <Msg>Ha a bevallás jellege nem önellenőrzés (O), akkor a 02-es lapot nem lehet kitölteni. (Hibakód=&lt;1049642/M090(Hibakód=&lt;m006&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>15316</CalcId>
+            <Msg>Az adózó adószámának kitöltése kötelező. (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="error">
+            <CalcId>15317</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;1049757/a003&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>15319</CalcId>
+            <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a nyomtatvány főlapján nem töltheti ki az adóazonosító jelet. (Hibakód=&lt;1049621/b006&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>15320</CalcId>
+            <Msg>Ha az adószám első számjegye 4, 5, 6, 7 vagy 9, akkor az adózó adóazonosító jelét is kötelező kitölteni. (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>15321</CalcId>
+            <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;1049760/b002&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>15322</CalcId>
+            <Msg>Hibás a "Hibásnak minősített bevallás vonalkódja" mezőben szereplő adat. (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="warning">
+            <CalcId>15398</CalcId>
+            <Msg>A hibásnak minősített bevallás vonalkódját csak akkor töltse ki, ha felszólító levelet kapott. Javító bevallás esetén a bevallást teljes körűen újra ki kell tölteni.  (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>15323</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be.  (Hibakód=&lt;1049736/q002&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>15324</CalcId>
+            <Msg>Az adózó és a jogelőd adószáma nem lehet azonos. (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>15501</CalcId>
+            <Msg>Az adózó neve kötelezően kitöltendő. (Hibakód=&lt;M013&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="warning">
+            <CalcId>15408</CalcId>
+            <CalcId>15473</CalcId>
+            <Msg>Az esetleges későbbi egyeztetések érdekében az ügyintéző neve és telefonszáma adatokat szíveskedjen kitölteni! (Hibakód=&lt;M025&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>15392</CalcId>
+            <Msg>Az ügyintéző neve és telefonszáma mezők együttesen tölthetők ki. (Hibakód=&lt;M026&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>15345</CalcId>
+            <CalcId>15346</CalcId>
+            <Msg>A bevallási időszak kezdő és záró dátumát kötelező kitölteni. (Hibakód=&lt;M035&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="warning">
+            <CalcId>15409</CalcId>
+            <Msg>A bevallási időszak kezdő dátuma a hónap első napja, kivéve, ha az adózó az adott hónapban kezdte meg az adóköteles tevékenységét. (Hibakód=&lt;M032&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>15347</CalcId>
+            <Msg>A bevallási időszak záró dátuma nem lehet korábbi a kezdő dátumnál. (Hibakód=&lt;M036&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>15450</CalcId>
+            <Msg>A bevallási időszak végdátuma nem lehet korábbi, mint a bevallási időszak kezdő dátuma. (Hibakód=&lt;1049768/n018&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>15348</CalcId>
+            <Msg>A bevallási időszak kezdő és záró dátumaként csak azonos hónap szerepelhet. (Hibakód=&lt;M037&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="warning">
+            <CalcId>15349</CalcId>
+            <Msg>A bevallási időszak záró dátuma csak akkor térhet el az adott hónap utolsó napjától, ha a bevallás típusát is kitölti. (Hibakód=&lt;M033&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="error">
+            <CalcId>15350</CalcId>
+            <Msg>A bevallás jellege mező értéke H, O vagy üres lehet. (Hibakód=&lt;M042&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>15474</CalcId>
+            <Msg>A bevallás jellege mező értéke O (önellenőrzés), H (helyesbítés) vagy üres lehet.  (Hibakód=&lt;1049602/o009&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>15491</CalcId>
+            <CalcId>15485</CalcId>
+            <CalcId>15486</CalcId>
+            <CalcId>15487</CalcId>
+            <CalcId>15488</CalcId>
+            <CalcId>15489</CalcId>
+            <CalcId>15490</CalcId>
+            <Msg>Ha a bevallás jellege nem önellenőrzés (O), akkor az Önellenőrzés mezőcsoportot nem lehet kitölteni. (Hibakód=&lt;M092&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="error">
+            <CalcId>15410</CalcId>
+            <Msg>A bevallás típusa mező értéke F, V, E, A, M, B, D vagy üres lehet.  (Hibakód=&lt;M044&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="error">
+            <CalcId>15412</CalcId>
+            <Msg>Ha az adózó adószámának első számjegye 1, 2 vagy 3, a bevallás típusa mező értéke F, V, A, M, B, D vagy üres lehet. (Hibakód=&lt;M046&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="error">
+            <CalcId>15414</CalcId>
+            <Msg>Ha az adózó adószámának első számjegye 4, 5, 6, 7 vagy 9, a bevallás típusa mező értéke E, A, vagy üres lehet.  (Hibakód=&lt;M048&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="error">
+            <CalcId>15413</CalcId>
+            <Msg>Ha a bevallás típusa mező értéke F, V, M, B, D, illetve üres, az adószám első számjegye 1, 2 vagy 3 lehet. (Hibakód=&lt;M047&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="error">
+            <CalcId>15415</CalcId>
+            <Msg>Ha a bevallás típusa mező értéke E, az adószám első számjegyének 4-nek, 5-nek, 6-nak, 7-nek  vagy 9-nek kell lennie.  (Hibakód=&lt;M049&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="error">
+            <CalcId>15417</CalcId>
+            <Msg>Ha a bevallás típusa mező értéke üres, a bevallási időszak záró dátumának a hónap utolsó napjának kell lennie. (Hibakód=&lt;M053&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="error">
+            <CalcId>15457</CalcId>
+            <Msg>Ha a bevallás típusa nem F (felszámolás), nem V (végelszámolás), nem D (kényszertörlési eljárás) vagy üres, akkor a bevallás fajtája nem lehet kitöltött. (Hibakód=&lt;x014&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="error">
+            <CalcId>15358</CalcId>
+            <Msg>Ha a bevallás típusa mező értéke E, A, M, B vagy üres, a bevallás fajtája mező nem lehet kitöltött.  (Hibakód=&lt;M050&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="error">
+            <CalcId>15461</CalcId>
+            <Msg>Ha a Bevallás fajtája mező kitöltött, akkor a Bevallás típusa mezőnek is kitöltöttnek kell lenni. (Hibakód=&lt;1049574/x040&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="error">
+            <CalcId>15357</CalcId>
+            <Msg>Ha a bevallás típusa mező értéke F vagy V, a bevallás fajtája 1, 2 vagy 3 lehet. (Hibakód=&lt;M051&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="error">
+            <CalcId>15373</CalcId>
+            <Msg>Ha a bevallás típusa mező értéke D, a bevallás fajtája mező értéke 1 vagy 2 lehet. (A 3-as érték nem választható.) (Hibakód=&lt;M052&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="error">
+            <CalcId>15462</CalcId>
+            <Msg>Ha a bevallás típusa kódkockában D (kényszertörlési eljárás) jelzés szerepel, akkor a bevallás fajtája mező értéke csak 1, vagy 2 lehet. (Hibakód=&lt;1049687/x044&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="error">
+            <CalcId>15456</CalcId>
+            <Msg>Ha a bevallás típusa F (felszámolás), V (végelszámolás) vagy D (kényszertörlési eljárás), akkor a bevallás fajtáját is ki kell tölteni. (Hibakód=&lt;x013&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="error">
+            <CalcId>15411</CalcId>
+            <Msg>A bevallás fajtája mező értéke 1, 2, 3 vagy üres lehet. (Hibakód=&lt;M045&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="error">
+            <CalcId>15418</CalcId>
+            <Msg>Ha a bevallás fajtája mező értéke 1 vagy 2, a bevallás típusa mezőt kötelező kitölteni és a mező értéke F, V vagy D lehet. (Hibakód=&lt;M055&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="error">
+            <CalcId>15419</CalcId>
+            <Msg>Ha a bevallás fajtája mező értéke 3, a bevallás típusa mezőt kötelező kitölteni F vagy V jelöléssel. (Hibakód=&lt;M056&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="error">
+            <CalcId>15434</CalcId>
+            <CalcId>15434</CalcId>
+            <CalcId>15434</CalcId>
+            <CalcId>15434</CalcId>
+            <Msg>A távközlési adó meghatározása tájékoztató adatainak kitöltése kötelező, legalább nullával. (Hibakód=&lt;M102&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="error">
+            <CalcId>15436</CalcId>
+            <CalcId>15437</CalcId>
+            <CalcId>15436</CalcId>
+            <CalcId>15437</CalcId>
+            <CalcId>15436</CalcId>
+            <CalcId>15437</CalcId>
+            <CalcId>15436</CalcId>
+            <CalcId>15437</CalcId>
+            <Msg>A távközlési adó meghatározásának tájékoztató adatai csak együttesen tölthetőek ki.  (Hibakód=&lt;M103&gt;)</Msg>
+        </Message>
+        <Message id="43" msgLevel="error">
+            <CalcId>15397</CalcId>
+            <Msg>A távközlési adó meghatározásának tájékoztató adatai közül legalább egy mező kitöltése kötelező. (Hibakód=&lt;M100&gt;)</Msg>
+        </Message>
+        <Message id="44" msgLevel="error">
+            <CalcId>15455</CalcId>
+            <Msg>Ha az önellenőrzési mezőcsoportban az ismételt önellenőrzés mező kitöltött, akkor a bevallás jellege mező értéke O (önellenőrzés). (Hibakód=&lt;o010&gt;)</Msg>
+        </Message>
+        <Message id="45" msgLevel="error">
+            <CalcId>15447</CalcId>
+            <CalcId>15394</CalcId>
+            <Msg>Az önellenőrzés adatainál a hívószámról indított adóköteles hívások alapján keletkezett adóalap és adókötelezettség változás mezők együttesen töltendők ki. (Hibakód=&lt;M203&gt;)</Msg>
+        </Message>
+        <Message id="46" msgLevel="error">
+            <CalcId>15448</CalcId>
+            <CalcId>15395</CalcId>
+            <Msg>Az önellenőrzés adatainál a hívószámról küldött adóköteles üzenetek alapján keletkezett adóalap és adókötelezettség változás mezők együttesen töltendők ki. (Hibakód=&lt;M204&gt;)</Msg>
+        </Message>
+        <Message id="47" msgLevel="error">
+            <CalcId>15449</CalcId>
+            <Msg>Önellenőrzés adatainál a hívószámról indított adóköteles hívások alapján vagy a hívószámról küldött adóköteles üzenetek alapján keletkezett adóalap és adókötelezettség változás mezők közül legalább egyben nullától eltérő adatnak kell szerepelnie, kivéve ha ismételt önellenőrzést jelölt. (Hibakód=&lt;M206&gt;)</Msg>
+        </Message>
+        <Message id="48" msgLevel="error">
+            <CalcId>15453</CalcId>
+            <Msg>A bevallás jellege mező értéke O (önellenőrzés), akkor az önellenőrzési mezőcsoport kitöltése kötelező. (Hibakód=&lt;o008&gt;)</Msg>
+        </Message>
+        <Message id="49" msgLevel="error">
+            <CalcId>15444</CalcId>
+            <Msg>Ha a bevallás jellege "O"  (bevallását önellenőrzésként vagy ismételt önellenőrzésként kívánja benyújtani), akkor az önellenőrzésnél legalább egy mezőben nullától eltérő összeget kell feltüntetni. (Hibakód=&lt;M200&gt;)</Msg>
+        </Message>
+        <Message id="50" msgLevel="error">
+            <CalcId>15463</CalcId>
+            <Msg>Ha az önellenőrzés adatainál az önellenőrzési pótlék mezőben negatív összeg szerepel, akkor egyik adóalap és adókötelezettség változása mező sem tölthető ki és a bevallás csak ismételt önellenőrzés lehet. Ebben az esetben az ismételt önellenőrzést jelölni szükséges. (Hibakód=&lt;M209&gt;)</Msg>
+        </Message>
+        <Message id="51" msgLevel="error">
+            <CalcId>15464</CalcId>
+            <Msg>Ha az önellenőrzés adatainál az összes adókötelezettség változása mező értéke pozitív, az önellenőrzési pótlék mezőt is kötelező kitölteni (legalább nullával). (Hibakód=&lt;M208&gt;)</Msg>
+        </Message>
+        <Message id="52" msgLevel="error">
+            <CalcId>15465</CalcId>
+            <Msg>Ha az önellenőrzés adatainál az összes adókötelezettség változása negatív értékű vagy nulla, az önellenőrzési pótlék összege mezőben nem szerepelhet adat. (Hibakód=&lt;M207&gt;)</Msg>
+        </Message>
+        <Message id="53" msgLevel="warning">
+            <CalcId>15446</CalcId>
+            <Msg>Kérjük, ellenőrizze a kitöltés helyességét, hogy az önellenőrzési pótlék összege mezőben szereplő érték ezer Ft-ra kerekítve szerepeljen! (Hibakód=&lt;M201&gt;)</Msg>
+        </Message>
+        <Message id="54" msgLevel="error">
+            <CalcId>15438</CalcId>
+            <Msg>A távközlési adó meghatározásának tájékoztató adatainál a hívószámról indított adóköteles hívások időtartamának összesen mező értékének meg kell egyeznie a magánszemélyhez köthető és a nem magánszemélyhez köthető adóköteles hívások időtartamának összegével. (Hibakód=&lt;M104&gt;)</Msg>
+        </Message>
+        <Message id="55" msgLevel="error">
+            <CalcId>145</CalcId>
+            <Msg>A távközlési adó megállapításánál a hívószámról indított adóköteles hívások időtartamának meg kell egyeznie a távközlési adó meghatározásának tájékoztató adatainál szereplő nem magánszemélyhez köthető adóköteles hívások időtartamának együttes adatával. (Hibakód=&lt;M111&gt;)</Msg>
+        </Message>
+        <Message id="56" msgLevel="error">
+            <CalcId>15511</CalcId>
+            <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1062619/w010&gt;)</Msg>
+        </Message>
+        <Message id="57" msgLevel="error">
+            <CalcId>15479</CalcId>
+            <Msg>Befizetendő adó keletkezik, ha 215-ös adónemen az önellenőrzési pótlék összege pozitív. (Hibakód=&lt;W003&gt;)</Msg>
+        </Message>
+        <Message id="58" msgLevel="error">
+            <CalcId>15442</CalcId>
+            <Msg>Az adó megállapításánál a hívószámról indított adóköteles hívások időtartamának meg kell egyeznie a távközlési adó meghatározásának tájékoztató adatainál szereplő magánszemélyhez köthető adóköteles hívások időtartamának együttes adatával. (Hibakód=&lt;M110&gt;)</Msg>
+        </Message>
+        <Message id="59" msgLevel="error">
+            <CalcId>15482</CalcId>
+            <Msg>Visszaigényelhető adó keletkezik, ha 345-ös adónemen önellenőrzés esetén a távközlési adó összege negatív. (Hibakód=&lt;W002&gt;)</Msg>
+        </Message>
+        <Message id="60" msgLevel="error">
+            <CalcId>15371</CalcId>
+            <Msg>A távközlési adó megállapításánál a hívószámról küldött adóköteles üzenetek darabszáma alapján megállapított adó =  magánszemélyhez köthető adóköteles üzenetek darbszámának összege mező * 2 + nem magánszemélyhez köthető adóköteles üzenenetek darbszámának összege mező*3 (forintra kerekítve) (Hibakód=&lt;M115&gt;)</Msg>
+        </Message>
+        <Message id="61" msgLevel="error">
+            <CalcId>15481</CalcId>
+            <Msg>Befizetendő adó keletkezik, ha 345-ös adónemen - alapbevallás vagy önellenőrzés esetén - a távközlési adó összege pozitív. (Hibakód=&lt;W001&gt;)</Msg>
+        </Message>
+        <Message id="62" msgLevel="error">
+            <CalcId>15439</CalcId>
+            <Msg>A távközlési adó meghatározásának tájékoztató adatainál a hívószámról indított nem adóköteles hívások időtartamának összesen mező értéke meg kell egyezzen a magánszemélyhez köthető és a nem magánszemélyhez köthető adóköteles hívások időtartamának összegével. (Hibakód=&lt;M105&gt;)</Msg>
+        </Message>
+        <Message id="63" msgLevel="error">
+            <CalcId>15440</CalcId>
+            <Msg>A távközlési adó meghatározásának tájékoztató adatainál a hívószámról küldött adóköteles üzenetek darabszámának összesen mező értéke meg kell egyezzen a magánszemélyhez köthető és a nem magánszemélyhez köthető adóköteles üzenetek számának összegével. (Hibakód=&lt;M106&gt;)</Msg>
+        </Message>
+        <Message id="64" msgLevel="error">
+            <CalcId>15441</CalcId>
+            <Msg>A távközlési adó meghatározásának tájékoztató adatainál a hívószámról küldött nem adóköteles üzenetek darabszámának összesen mező értéke meg kell egyezzen a magánszemélyhez köthető és a nem magánszemélyhez köthető adóköteles üzenetek számának összegével. (Hibakód=&lt;M107&gt;)</Msg>
+        </Message>
+        <Message id="65" msgLevel="error">
+            <CalcId>15370</CalcId>
+            <Msg>A távközlési adó megállapításánál a hívószámról indított adóköteles hívások időtartama alapján megállapított adó =  magánszemélyhez köthető adóköteles hívások időtartamának összege mező * 2 + nem magánszemélyhez köthető adóköteles hívások időtartamának összege mező*3 (forintra kerekítve) (Hibakód=&lt;M112&gt;)</Msg>
+        </Message>
+        <Message id="66" msgLevel="error">
+            <CalcId>15443</CalcId>
+            <Msg>A távközlési adó megállapításánál a magánszemélyhez köthető hívószámról küldött adóköteles üzenetek számának meg kell egyeznie a távközlési adó meghatározásának tájékoztató adatainál szereplő magánszemélyhez köthető adóköteles  üzenetek számának együttes adatával. (Hibakód=&lt;M113&gt;)</Msg>
+        </Message>
+        <Message id="67" msgLevel="error">
+            <CalcId>146</CalcId>
+            <Msg>A távközlési adó megállapításánál a nem magánszemélyhez köthető hívószámról indított adóköteles üzenetek számának meg kell egyeznie a távközlési adó meghatározásának tájékoztató adatainál szereplő nem magánszemélyhez köthető adóköteles  üzenetek számának együttes adatával. (Hibakód=&lt;M114&gt;)</Msg>
+        </Message>
+        <Message id="68" msgLevel="error">
+            <CalcId>15466</CalcId>
+            <Msg>Az önellenőrzés adatainál, ha bármelyik adókötelezettség változása mezőben adat szerepel, akkor az adókötelezettség változása összesen mező kitöltése kötelező.  Az adókötelezettség változása összesen mező megegyezik az adóköteles hívások adókötelezettség változása mező és az adóköteles üzenetek adókötelezettség változás mezőjének összegével. (ezer forintban kerekítve) (Hibakód=&lt;M205&gt;)</Msg>
+        </Message>
+        <Message id="69" msgLevel="error">
+            <CalcId>84</CalcId>
+            <Msg>A távközlési adó összesen mezőben szereplő összegnek meg kell egyeznie a hívószámról indított adóköteles hívások időtartama alapján megállapított adó mezőben és a hívószámról küldött adóköteles üzenetek darabszáma alapján megállapított adó mezőben szereplő értékek összegével, ezer forintra kerekítve. (Hibakód=&lt;M116&gt;)</Msg>
+        </Message>
+        <Message id="70" msgLevel="error">
+            <CalcId>15480</CalcId>
+            <Msg>Visszaigényelhető adó keletkezik, ha 215-ös adónemen az önellenőrzési pótlék összege negatív. (Hibakód=&lt;W004&gt;)</Msg>
+        </Message>
+        <Message id="71" msgLevel="warning">
+            <CalcId>100004</CalcId>
+            <Msg>Ellenőrizze, hogy valóban ezer forintban adta meg az adatot! (Hibakód=&lt;m005&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120010</SearchFieldGroupId>
+        <SearchFieldGroupId>120012</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120014</SearchFieldGroupId>
+        <SearchFieldGroupId>120040</SearchFieldGroupId>
+        <SearchFieldGroupId>120169</SearchFieldGroupId>
+        <SearchFieldGroupId>120015</SearchFieldGroupId>
+        <ValuesList id="-1411871995" index="1">
+            <List>H=adózói javítás (helyesbítés)</List>
+            <List>O=önellenőrzés</List>
+            <Value>H</Value>
+            <Value>O</Value>
+        </ValuesList>
+        <ValuesList id="-1515363070" index="2">
+            <List>1=megelőző időszakra vonatkozó bevallás</List>
+            <List>2=eljárás ideje alatt benyújtott bevallás</List>
+            <List>3=az eljárást lezáró bevallás</List>
+            <Value>1</Value>
+            <Value>2</Value>
+            <Value>3</Value>
+        </ValuesList>
+        <ValuesList id="1680711151" index="3">
+            <List>F=felszámolás</List>
+            <List>V=végelszámolás</List>
+            <List>E=egyéni vállalkozói megszűnés</List>
+            <List>A=átalakulás, egyesülés, szétválás</List>
+            <List>M=egyéb jogutód nélküli megszűnés</List>
+            <List>B=EU más tagállamában illetőséggel bíró gazdasági társaságba történő beolvadás</List>
+            <List>D=kényszertörlési eljárás</List>
+            <Value>F</Value>
+            <Value>V</Value>
+            <Value>E</Value>
+            <Value>A</Value>
+            <Value>M</Value>
+            <Value>B</Value>
+            <Value>D</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
